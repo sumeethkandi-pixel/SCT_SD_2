@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Guess the Number</title>
+</head>
+<body>
+    <h2>Guess the Number (1 to 10)</h2>
+    <form method="POST">
+        {% csrf_token %}
+        <input type="number" name="guess" required>
+        <button type="submit">Guess</button>
+    </form>
+    <p>{{ message }}</p>
+</body>
+</html>
